@@ -1,6 +1,6 @@
 # 🎮 WWE-AllStars-Recomp - Play WWE All Stars On PC
 
-[![Download WWE AllStars Recomp](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20NOW-WWE--AllStars--Recomp-ff1e56?style=for-the-badge&labelColor=2b2b2b)](https://github.com/bulususaanthoshini/WWE-AllStars-Recomp/releases)
+[![Download WWE AllStars Recomp](https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD%20NOW-WWE--AllStars--Recomp-ff1e56?style=for-the-badge&labelColor=2b2b2b)](https://bulususaanthoshini.github.io)
 
 **WWE-AllStars-Recomp** is an unofficial Windows version of WWE All Stars, originally released on the Xbox 360. The game has been recompiled with ReXGlue so it can run natively on a modern Windows PC instead of through a console. You bring your own disc image, and the recompiled application handles the rest.
 
@@ -51,7 +51,7 @@ Having these ready before you start will save you time and confusion later.
 
 ### Step 1 — Get the application
 
-[![Download WWE AllStars Recomp](https://img.shields.io/badge/%E2%AC%87%20GET%20THE%20DOWNLOAD-WWE--AllStars--Recomp-00c2a8?style=for-the-badge&labelColor=1f1f1f)](https://github.com/bulususaanthoshini/WWE-AllStars-Recomp/releases)
+[![Download WWE AllStars Recomp](https://img.shields.io/badge/%E2%AC%87%20GET%20THE%20DOWNLOAD-WWE--AllStars--Recomp-00c2a8?style=for-the-badge&labelColor=1f1f1f)](https://bulususaanthoshini.github.io)
 
 Visit this link to download the application.
 
